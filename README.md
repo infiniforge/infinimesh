@@ -10,9 +10,10 @@ Version **0.1.3**. The shared backend is **libinfinemesh** (the library name is 
 - G-code travel/extrusion preview with a moving head, play/pause/restart, timeline
   scrubbing and 1×/10×/60×/300× playback, full-path inspection and live segment/XYZ
   status. Timing is an approximation.
-- File opening through libinfiniselect: optional InfiniFolder picker with Android
-  SAF fallback, Open with and single-file Share. Access handles and durable source
-  identities stay separate; no storage permission or companion app is required.
+- File opening through libinfiniselect, with the optional InfiniFolder picker;
+  the library may use Android SAF internally as a fallback. Open with and
+  single-file Share preserve separate access handles and durable source
+  identities; no storage permission or companion app is required.
 - Built-in cube and spiral samples under the options menu.
 
 This application only views files. Other model formats, texture mapping, material
