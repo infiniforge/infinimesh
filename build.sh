@@ -18,5 +18,6 @@ if [ -n "${TERMUX_VERSION:-}" ]; then
 fi
 git submodule update --init --recursive
 python3 scripts/check-dependencies.py
+python3 libraries/libinfiniselect/scripts/check-client-storage.py .
 ./gradlew assembleDebug lintDebug :libinfinemesh:mesh-core:test :libinfinemesh:mesh-android:testDebugUnitTest :libinfiniselect:select-android:testDebugUnitTest "$@"
 cp build/outputs/apk/debug/*.apk InfiniMesh-debug.apk

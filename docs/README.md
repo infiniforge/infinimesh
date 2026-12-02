@@ -7,3 +7,5 @@
 - [Shared library API](../libraries/libinfinemesh/docs/API.md)
 - [Launcher artwork and transparent base](../artwork/README.md)
 - [Generated ecosystem inventory](ECOSYSTEM.md)
+
+- [File selection and storage gateway](storage-gateway.md).

@@ -148,7 +148,8 @@ public final class MeshActivity extends Activity {
         // Wildcard MIME keeps generically labelled STL/G-code available in the SAF fallback.
         OpenRequest request=new OpenRequest("infinimesh","InfiniMesh",Collections.singletonList("*/*"),
             false,null,Arrays.asList("stl","gcode","gco","gc","g","ngc"),false,0,
-            MultipleSelectionDelivery.ITEM_URIS,SelectionMetadataFormat.NONE,false,null,false,null);
+            MultipleSelectionDelivery.ITEM_URIS,SelectionMetadataFormat.NONE,false,null,false,null,
+            Collections.emptyList(),null);
         try { InfiniSelect.INSTANCE.open(this,request,OPEN); }
         catch(ActivityNotFoundException e) { error("No file selection source is available."); }
     }
