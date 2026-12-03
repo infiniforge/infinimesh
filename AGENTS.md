@@ -9,3 +9,7 @@ identity. Use libinfiniselect for selection, grant-aware reads and durable sourc
 Keep library source pins explicit and document supported format subsets.
 No writing models, slicing, editing or printer-control features belong here.
 Generated ecosystem copies come from ../.github/ecosystem.json and its generator.
+
+Use the pinned libinfinibug public API for debug buttons, screenshots, report notes
+and export; see docs/debug-actions.md and libraries/libinfinibug/docs/integration.md.
+Do not add separate debug sharing, pickers, capture or GitHub authorization code.

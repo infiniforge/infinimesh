@@ -14,3 +14,5 @@ System.setProperty("infini.dependencies", dependencyRoot.canonicalPath)
 includeBuild("libraries/libinfinistream")
 includeBuild("libraries/libinfinemesh")
 includeBuild("libraries/libinfiniselect")
+
+includeBuild("libraries/libinfinibug")

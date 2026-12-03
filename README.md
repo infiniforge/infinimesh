@@ -54,3 +54,5 @@ cd libraries/libinfinemesh
 [MIT license](LICENSE.md). The mesh icon base and samples are original project assets; the icon uses the
 shared suite infinity emblem and InfiniFolder compositor. See
 [artwork provenance and regeneration](artwork/README.md).
+
+Debug builds share [standard screenshot/log export actions](docs/debug-actions.md).
