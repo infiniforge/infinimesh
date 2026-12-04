@@ -17,3 +17,8 @@ Device capture, picker grants and export still require on-device verification.
 The host enables android.useAndroidX=true for the shared debug file provider.
 The application remains a platform-Activity Java app; no UI framework migration
 is required.
+
+Writable directory results and durable access are validated by InfiniSelect inside
+libinfinibug, including provider ownership and directory-create capabilities.
+Do not add app-owned grant-flag checks or alternative pickers. Provider checks run
+on the library worker; actual grants and exported files still need device acceptance.
